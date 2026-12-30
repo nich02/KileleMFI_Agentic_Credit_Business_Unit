@@ -1,0 +1,6 @@
+{
+  "name": "Campaign Studio: Interactive What-If Simulator",
+  "description": "Interactive marketing forecast simulator with live unit economics, diminishing returns modeling, deterministic margin guardrails, and an executive kickoff slide outline generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
